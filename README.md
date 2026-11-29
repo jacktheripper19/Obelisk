@@ -138,7 +138,7 @@ Press **Shift+Tab** during a game to open the overlay without leaving it; Settin
 
 ### Controllers
 
-Gamepads work in Windows games, which see them as Xbox controllers. Mac games use macOS's own controller support.
+Gamepads work in Windows games, which see them as Xbox controllers. Mac games use macOS's own controller support. Games that read gamepads only through Steam Input, such as ELDEN RING NIGHTREIGN, get them there too, with the controls the game ships for Xbox controllers.
 
 Some controllers, such as the Steam Controller, get full support once Obelisk is allowed in **System Settings → Privacy & Security → Input Monitoring**.
 

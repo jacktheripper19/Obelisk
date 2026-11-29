@@ -75,6 +75,7 @@ On either engine, for an Xbox game alone, each a path as the unix side of that e
 ### The Steam bridge
 
 - Voile's ntdll sends the exports of `steamclient(64).dll` to lsteamclient.
+- With `OBELISK_STEAM_INPUT=1`, which a game profile sets, lsteamclient's SteamInput005 to 007 serve XInput's gamepads as Xbox controllers, after the game's action manifest and Xbox layout. A runtime without it ignores the variable, as `wsd --render-percent`, and the game finds no controller there, as before.
 - lsteamclient loads the Intel slice of Obelisk's `steamclient.dylib` from `STEAM_COMPAT_CLIENT_INSTALL_PATH`.
 - `steam.exe` starts the game, which gets `SteamAppId`, `SteamGameId` and `SteamOS`.
 - In the Linux engine, `~/.steam/sdk64` leads to `/opt/steam/linux64`.
